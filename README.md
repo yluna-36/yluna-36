@@ -11,13 +11,15 @@
 <td width="50%" valign="top">
 <p align="center"><a href="https://yluna-36.github.io/inner/lab/attempts/starwing/"><img src="images/starwing-mesh-compare.webp" width="100%" alt="星翼 · 两版面雕"></a></p>
 <strong>星翼 · 两版面雕</strong><br>
-拖动中线，对照两版卷发。第四版静止时有 333.6 万个三角面。<br>
+<strong>原画</strong>　参考一幅带小红书水印的正面插画，作者和首发链接待核实。<br>
+<strong>我的工作</strong>　用 AI 辅助补绘三视图，重新建模、调整面雕和卷发，实现两版联动对照。第四版有 333.6 万个三角面。<br>
 <a href="https://yluna-36.github.io/inner/lab/attempts/starwing/">转动手办 ↗</a> · <a href="https://github.com/yluna-36/starwing-mesh-compare">网格与相机</a>
 </td>
 <td width="50%" valign="top">
 <p align="center"><a href="https://yluna-36.github.io/inner/lab/attempts/ako-print/"><img src="images/halo-print-study.webp" width="81%" alt="把颜色留给光环"></a></p>
 <strong>把颜色留给光环</strong><br>
-切了 13 盘才发现，六色版有 88.57% 的料用在冲刷和擦料塔上。<br>
+<strong>原雕模</strong>　<a href="https://cults3d.com/en/3d-model/art/ako-amau-dress-blue-archive">PikkyPrints · 天雨亚子（礼服）</a>，角色出自《蔚蓝档案》。模型文件来自第三方站点 STLDownloads。<br>
+<strong>我的工作</strong>　把 21 件重组为 4 件，优化支撑，做了 13 盘切片对比和夜光预览。六色版有 88.57% 的料用在冲刷和擦料塔上。<br>
 <a href="https://yluna-36.github.io/inner/lab/attempts/ako-print/">调整配色 ↗</a> · <a href="https://github.com/yluna-36/halo-print-study">切片数据</a>
 </td>
 </tr>
