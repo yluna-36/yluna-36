@@ -27,14 +27,16 @@
 <td width="50%" valign="top">
 <p align="center"><a href="https://yluna-36.github.io/inner/lab/attempts/noa-pet/"><img src="images/after-school-desk.webp" width="100%" alt="放学后的书桌"></a></p>
 <strong>放学后的书桌</strong><br>
-试着把笔速调到四分之一，看看哪一缕头发曾经跟着笔跑。<br>
-<a href="https://yluna-36.github.io/inner/lab/attempts/noa-pet/">逗逗桌宠 ↗</a> · <a href="https://github.com/yluna-36/after-school-desk">动作播放器</a>
+<strong>原作与参考</strong>　<a href="https://www.bluearchive-cn.com/">《蔚蓝档案》</a>（NEXON Games）。Hwansang 设计诺亚，DoReMi 绘制诺亚、亚子和日奈的常服立绘。日奈另参考了<a href="https://x.com/otohacomet_888/status/2003398746965705016">音彗こめと的漫画</a>。<br>
+<strong>我的工作</strong>　用 AI 辅助绘制动作帧，把手、笔和发丝分层，编排双人小剧场，做了能拖动、慢放的 Canvas 播放器。<br>
+<a href="https://yluna-36.github.io/inner/lab/attempts/noa-pet/">逗逗桌宠 ↗</a> · <a href="https://github.com/yluna-36/after-school-desk">动作播放器</a> · <a href="https://github.com/yluna-36/after-school-desk#素材与分工">素材与分工</a>
 </td>
 <td width="50%" valign="top">
 <p align="center"><a href="https://yluna-36.github.io/inner/lab/attempts/opera/"><img src="images/frame-switch.webp" width="84%" alt="无声小剧场 · 四部短片"></a></p>
 <strong>无声小剧场 · 四部短片</strong><br>
-从第 28 秒开始看。拉环一动，月亮车就要冲上舞台了。<br>
-<a href="https://yluna-36.github.io/inner/lab/attempts/opera/">看短片 ↗</a> · <a href="https://github.com/yluna-36/frame-switch">四部片与源码</a>
+<strong>原作与参考</strong>　《蔚蓝档案》同人。三部 3D 短片的游戏立绘署名 DoReMi 和 kokosando。模型可在 <a href="https://github.com/lihaohong6/BlueArchiveModels">BlueArchiveModels</a> 核对，建模者待核实。《屑屑》参考 <a href="https://www.bilibili.com/video/BV1NU411S7sx/">ChiliChill 的原作（画师姜可以吃_）</a>和 <a href="https://www.bilibili.com/video/BV1KFnz6uEWN/">Hauntuuu 的若娜瓦版</a>。<br>
+<strong>我的工作</strong>　改编对白和分镜，搭建三座可换机位的舞台，用 AI 辅助绘制手书，做了逐帧播放器。<br>
+<a href="https://yluna-36.github.io/inner/lab/attempts/opera/">看短片 ↗</a> · <a href="https://github.com/yluna-36/frame-switch">四部片与源码</a> · <a href="https://github.com/yluna-36/frame-switch#素材与分工">七部短片署名</a>
 </td>
 </tr>
 </table>
@@ -46,8 +48,9 @@
 <td width="50%" valign="top">
 <a href="https://yluna-36.github.io/inner/lab/attempts/suzhou/"><img src="images/suzhou-paper-theater.webp" width="100%" alt="苏州拾星记"></a>
 <br><strong>苏州拾星记</strong><br>
-在第 801 帧停下来，转动镜头看河对岸。<br>
-<a href="https://yluna-36.github.io/inner/lab/attempts/suzhou/">体验 ↗</a> · <a href="https://github.com/yluna-36/suzhou-paper-theater">源码</a>
+<strong>故事与素材</strong>　YLUNA 原创无声短片，用 AI 辅助绘制平江路街景、道具和人物表情。<br>
+<strong>我的工作</strong>　用 Three.js 搭起纸剧场，给男孩做关节，让齿轮带动一河灯火。第 801 帧可以停下来换个角度看。<br>
+<a href="https://yluna-36.github.io/inner/lab/attempts/suzhou/">体验 ↗</a> · <a href="https://github.com/yluna-36/suzhou-paper-theater">源码</a> · <a href="https://github.com/yluna-36/suzhou-paper-theater#素材与分工">素材与分工</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://yluna-36.github.io/spark/light-field/"><img src="images/photon-field.png" width="100%" alt="光场 · 粒子实验室"></a>
